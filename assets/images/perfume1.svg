@@ -1,0 +1,30 @@
+<svg width="200" height="280" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background with gradient -->
+  <defs>
+    <linearGradient id="bgGradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5e6d3;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e8d5c4;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="bottleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#c9a961;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f4d58d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d4a76a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="280" fill="url(#bgGradient1)"/>
+  <!-- Perfume bottle -->
+  <rect x="65" y="80" width="70" height="120" rx="3" fill="url(#bottleGradient)" stroke="#d4a76a" stroke-width="2"/>
+  <!-- Bottle cap -->
+  <rect x="80" y="60" width="40" height="20" rx="2" fill="#b8860b"/>
+  <rect x="75" y="50" width="50" height="10" fill="#8b6914"/>
+  <!-- Label -->
+  <rect x="75" y="110" width="50" height="50" fill="#f5f5f0" stroke="#b8860b" stroke-width="1"/>
+  <text x="100" y="125" font-family="Georgia, serif" font-size="9" fill="#333" text-anchor="middle" font-weight="bold">LUXURY</text>
+  <text x="100" y="140" font-family="Georgia, serif" font-size="8" fill="#666" text-anchor="middle">EAU DE</text>
+  <text x="100" y="152" font-family="Georgia, serif" font-size="8" fill="#666" text-anchor="middle">PARFUM</text>
+  <!-- Sparkle effect -->
+  <circle cx="140" cy="90" r="2" fill="#fff" opacity="0.8"/>
+  <circle cx="135" cy="100" r="1.5" fill="#fff" opacity="0.6"/>
+  <!-- Price tag -->
+  <text x="100" y="250" font-family="Arial, sans-serif" font-size="18" fill="#c9a961" text-anchor="middle" font-weight="bold">$99</text>
+</svg>
